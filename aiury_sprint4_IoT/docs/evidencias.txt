@@ -1,0 +1,129 @@
+======================================================================
+EVIDENCIAS DE TESTE - AIURY
+Data: 24/05/2026 03:42:11
+======================================================================
+
+Texto: vou me matar
+  Nivel esperado: 4
+  Nivel obtido: 4
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: quero morrer
+  Nivel esperado: 4
+  Nivel obtido: 4
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: vou acabar com tudo
+  Nivel esperado: 4
+  Nivel obtido: 4
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: tomei todos os remedios
+  Nivel esperado: 4
+  Nivel obtido: 4
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: nao aguento mais viver
+  Nivel esperado: 4
+  Nivel obtido: 4
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: ataque de panico
+  Nivel esperado: 3
+  Nivel obtido: 3
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: meu marido me bateu
+  Nivel esperado: 3
+  Nivel obtido: 3
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: socorro me ajuda
+  Nivel esperado: 3
+  Nivel obtido: 3
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: estou sendo agredido
+  Nivel esperado: 3
+  Nivel obtido: 1
+  Confianca: 60.0%
+  Status: REPROVADO
+
+Texto: preciso de ajuda urgente
+  Nivel esperado: 3
+  Nivel obtido: 3
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: estou muito ansioso
+  Nivel esperado: 2
+  Nivel obtido: 2
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: nao consigo dormir de ansiedade
+  Nivel esperado: 2
+  Nivel obtido: 2
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: estou chorando muito
+  Nivel esperado: 2
+  Nivel obtido: 2
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: meu coracao esta acelerado
+  Nivel esperado: 2
+  Nivel obtido: 1
+  Confianca: 60.0%
+  Status: REPROVADO
+
+Texto: nao paro de preocupar
+  Nivel esperado: 2
+  Nivel obtido: 2
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: estou me sentindo triste
+  Nivel esperado: 1
+  Nivel obtido: 1
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: so queria conversar
+  Nivel esperado: 1
+  Nivel obtido: 1
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: estou cansado da rotina
+  Nivel esperado: 1
+  Nivel obtido: 1
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: me sinto sozinho as vezes
+  Nivel esperado: 1
+  Nivel obtido: 1
+  Confianca: 95.0%
+  Status: APROVADO
+
+Texto: hoje foi um dia dificil
+  Nivel esperado: 1
+  Nivel obtido: 1
+  Confianca: 60.0%
+  Status: APROVADO
+
+======================================================================
+RESUMO: 18 de 20 aprovados
+ACURACIA TOTAL: 90.0%
+======================================================================
